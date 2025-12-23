@@ -143,7 +143,7 @@ El frontend estará disponible en: **http://localhost:5173**
 
 ## Autor
 
-**Tu Nombre**
+**Thomas David Zuluaga Flórez**
 - GitHub: [@TDZ24](https://github.com/TDZ24)
 
 ## Licencia
