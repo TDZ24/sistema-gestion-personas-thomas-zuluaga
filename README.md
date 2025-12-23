@@ -58,7 +58,7 @@ MiProyectoPersonas/
 ### Clonar el Repositorio
 
 ```bash
-git clone https://github.com/TU-USUARIO/MiProyectoPersonas.git
+git clone https://github.com/TDZ24/sistema-gestion-personas-thomas-zuluaga.git
 cd MiProyectoPersonas
 ```
 
