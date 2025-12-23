@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Responsive para navegación */
+@media (max-width: 768px) {
+  nav > div {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  nav a {
+    text-align: center;
+  }
+}
+
+/* Responsive para tablas */
+@media (max-width: 768px) {
+  table {
+    font-size: 0.9rem;
+  }
+  
+  th, td {
+    padding: 8px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  table {
+    font-size: 0.8rem;
+  }
+  
+  th, td {
+    padding: 6px !important;
+  }
+}
+
+html, body, #root {
+  width: 100%;
+  overflow-x: hidden;
+}

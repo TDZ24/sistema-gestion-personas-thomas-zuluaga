@@ -1,0 +1,24 @@
+# Backend - .NET
+PersonasAPI/bin/
+PersonasAPI/obj/
+PersonasAPI/.vs/
+PersonasAPI/*.user
+PersonasAPI/*.suo
+PersonasAPI/.vscode/
+
+# Frontend - Node
+personas-frontend/node_modules/
+personas-frontend/dist/
+personas-frontend/.vite/
+personas-frontend/.env.local
+personas-frontend/.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
