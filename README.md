@@ -133,13 +133,13 @@ El frontend estará disponible en: **http://localhost:5173**
 ## Capturas de Pantalla
 
 ### Página Principal con Buscador
-![Inicio](screenshots/inicio.png)
+![Inicio](/images/Imagen%201.png)
 
 ### Formulario de Agregar Persona
-![Formulario](screenshots/formulario.png)
+![Formulario](/images/Imagen%202.png)
 
 ### Listado de Personas
-![Listado](screenshots/listado.png)
+![Listado](/images/imagen%203.png)
 
 ## Autor
 
